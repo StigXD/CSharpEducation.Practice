@@ -55,4 +55,8 @@
     <Project Path="Practice3/Practice3.Task8/Practice3.Task8.csproj" />
     <Project Path="Practice3/Practice3.Task9/Practice3.Task9.csproj" />
   </Folder>
+  <Folder Name="/Practice5/">
+    <Project Path="Practice5/Practice5.Task1-2/Practice5.Task1-2.csproj" Id="bcc2679c-a446-4d41-8b8c-3f2288b4fdc9" />
+    <Project Path="Practice5/Practice5.Task3/Practice5.Task3.csproj" Id="8b796fa0-073d-4bf7-9851-178dace86bda" />
+  </Folder>
 </Solution>
